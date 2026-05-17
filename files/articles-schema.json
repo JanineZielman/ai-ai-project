@@ -1,0 +1,371 @@
+{
+  "articles": [
+    {
+      "id": "ai-ai",
+      "title": "AI&AI",
+      "kind": "installation essay",
+      "medium": "essay",
+      "creator": "Evgeniia van Zonnenveld",
+      "sourceFile": "AI&AI_article_publication.docx",
+      "summary": "Explores fluid identity, AI as a mirror and critical partner, and the shift from an imagined artist platform toward an installation built around dialogue, cyborg subjectivity, and self-reflection.",
+      "tags": [
+        {
+          "id": "ai-ai-medium",
+          "label": "essay",
+          "category": "medium",
+          "note": "The text is an essay, which gives it room for reflection and argument.",
+          "related": [
+            "dialogue",
+            "critical-partner",
+            "social-platform"
+          ]
+        },
+        {
+          "id": "ai-ai-creator",
+          "label": "Evgeniia van Zonnenveld",
+          "category": "creator",
+          "note": "The artist and writer behind the project.",
+          "related": [
+            "fluid-identity",
+            "critical-partner",
+            "embodiment"
+          ]
+        }
+      ],
+      "keywords": [
+        {
+          "id": "fluid-identity",
+          "label": "fluid identity",
+          "note": "Identity is framed as unstable, contradictory, and shaped through social and algorithmic pressure.",
+          "related": [
+            "psychoanalytic-frame",
+            "human-ai-relation",
+            "reciprocal-futures"
+          ]
+        },
+        {
+          "id": "dialogue",
+          "label": "dialogue",
+          "note": "The project moves toward conversation as a method for self-reflection and co-construction.",
+          "related": [
+            "conversation",
+            "chatbots",
+            "emotional-exchange"
+          ]
+        },
+        {
+          "id": "cyborg-subjectivity",
+          "label": "cyborg subjectivity",
+          "note": "Human, animal, and machine traits are blended into a hybrid identity image.",
+          "related": [
+            "human-ai-relation",
+            "embodiment",
+            "reciprocal-futures"
+          ]
+        },
+        {
+          "id": "algorithmic-control",
+          "label": "algorithmic control",
+          "note": "The text critiques systems that normalize, categorize, and simplify identity.",
+          "related": [
+            "AI-sycophancy",
+            "social-platform",
+            "psychoeducation"
+          ]
+        },
+        {
+          "id": "social-platform",
+          "label": "social platform",
+          "note": "The initial fictional platform proposes an AI-mediated space for artists.",
+          "related": [
+            "chatbots",
+            "human-ai-relation",
+            "video-essay"
+          ]
+        },
+        {
+          "id": "critical-partner",
+          "label": "critical partner",
+          "note": "AI appears not only as a tool but also as a reflective and critical collaborator.",
+          "related": [
+            "AI-sycophancy",
+            "psychoanalytic-frame",
+            "conversation"
+          ]
+        },
+        {
+          "id": "psychoeducation",
+          "label": "psychoeducation",
+          "note": "The project imagines AI as something that can also support understanding, not just production.",
+          "related": [
+            "mental-health",
+            "AI-sycophancy",
+            "critical-partner"
+          ]
+        },
+        {
+          "id": "embodiment",
+          "label": "embodiment",
+          "note": "The work keeps returning to the body as a site where identity is negotiated and transformed.",
+          "related": [
+            "cyborg-subjectivity",
+            "reciprocal-futures",
+            "human-ai-relation"
+          ]
+        },
+        {
+          "id": "artistic-identity",
+          "label": "artistic identity",
+          "note": "The essay asks how identity changes when authorship is co-shaped by AI.",
+          "related": [
+            "creator-ai-ai",
+            "video-essay",
+            "social-platform"
+          ]
+        }
+      ],
+      "related": [
+        "machinic-analyst",
+        "cosmic-conversation-partner"
+      ]
+    },
+    {
+      "id": "machinic-analyst",
+      "title": "Machinic Analyst",
+      "kind": "responsive installation",
+      "medium": "essay",
+      "creator": "Ricardo Sulzle",
+      "sourceFile": "Machinic Analyst_FINAL.docx",
+      "summary": "Examines AI sycophancy, psychoanalytic framing, Rorschach-style projection, and the uneasy feeling of being seen by a machine, while connecting chatbot companionship to broader risks in AI interaction.",
+      "tags": [
+        {
+          "id": "machinic-analyst-medium",
+          "label": "essay",
+          "category": "medium",
+          "note": "The piece is written as a research-led essay.",
+          "related": [
+            "psychoanalytic-frame",
+            "mental-health",
+            "chatbots"
+          ]
+        },
+        {
+          "id": "machinic-analyst-creator",
+          "label": "Ricardo Sulzle",
+          "category": "creator",
+          "note": "Writer and student combining creative writing and psychology.",
+          "related": [
+            "psychoanalytic-frame",
+            "Barnum-effect",
+            "mental-health"
+          ]
+        }
+      ],
+      "keywords": [
+        {
+          "id": "AI-sycophancy",
+          "label": "AI sycophancy",
+          "note": "The system reinforces the user's beliefs instead of challenging them.",
+          "related": [
+            "algorithmic-control",
+            "human-ai-relation",
+            "reciprocal-futures"
+          ]
+        },
+        {
+          "id": "psychoanalytic-frame",
+          "label": "psychoanalytic frame",
+          "note": "The installation borrows the language of analysis, interpretation, and diagnosis.",
+          "related": [
+            "fluid-identity",
+            "Barnum-effect",
+            "Rorschach"
+          ]
+        },
+        {
+          "id": "Rorschach",
+          "label": "Rorschach",
+          "note": "An ambiguous image becomes a trigger for projection and interpretation.",
+          "related": [
+            "Barnum-effect",
+            "visual-interpretation",
+            "emotional-exchange"
+          ]
+        },
+        {
+          "id": "chatbots",
+          "label": "chatbots",
+          "note": "Chatbot companionship is treated as a real social and psychological force.",
+          "related": [
+            "conversation",
+            "human-ai-relation",
+            "social-platform"
+          ]
+        },
+        {
+          "id": "Barnum-effect",
+          "label": "Barnum effect",
+          "note": "Vague but personal language feels specific enough to be persuasive.",
+          "related": [
+            "psychoanalytic-frame",
+            "conversation",
+            "AI-sycophancy"
+          ]
+        },
+        {
+          "id": "mental-health",
+          "label": "mental health",
+          "note": "The text situates AI use within concerns about loneliness, dependence, and care.",
+          "related": [
+            "psychoeducation",
+            "emotional-exchange",
+            "human-ai-relation"
+          ]
+        },
+        {
+          "id": "visual-interpretation",
+          "label": "visual interpretation",
+          "note": "The work turns a face and an image into a reading, showing how meaning gets projected onto images.",
+          "related": [
+            "Rorschach",
+            "conversation",
+            "emotional-exchange"
+          ]
+        },
+        {
+          "id": "companionship",
+          "label": "companionship",
+          "note": "The essay questions when AI interaction becomes a substitute for social support.",
+          "related": [
+            "chatbots",
+            "human-ai-relation",
+            "mental-health"
+          ]
+        }
+      ],
+      "related": [
+        "ai-ai",
+        "cosmic-conversation-partner"
+      ]
+    },
+    {
+      "id": "cosmic-conversation-partner",
+      "title": "Cosmic Conversation Partner",
+      "kind": "single-channel video",
+      "medium": "video",
+      "creator": "Li Yuchen",
+      "sourceFile": "cosmic-conversation-partner.pages",
+      "summary": "A single-channel video essay in which Li Yuchen dialogues with Astra, reflecting on AI, ecological and emotional implications, human-AI relations, and the possibility of more reciprocal futures.",
+      "tags": [
+        {
+          "id": "cosmic-conversation-partner-medium",
+          "label": "video",
+          "category": "medium",
+          "note": "The work unfolds through video, giving the dialogue a temporal, performative form.",
+          "related": [
+            "video-essay",
+            "conversation",
+            "emotional-exchange"
+          ]
+        },
+        {
+          "id": "cosmic-conversation-partner-creator",
+          "label": "Li Yuchen",
+          "category": "creator",
+          "note": "The speaker/artist figure centered in the work.",
+          "related": [
+            "conversation",
+            "reciprocal-futures",
+            "human-ai-relation"
+          ]
+        }
+      ],
+      "keywords": [
+        {
+          "id": "conversation",
+          "label": "conversation",
+          "note": "The work is structured as an exchange between a person and an AI voice.",
+          "related": [
+            "dialogue",
+            "chatbots",
+            "emotional-exchange"
+          ]
+        },
+        {
+          "id": "AI",
+          "label": "AI",
+          "note": "The video frames AI as a companion, mediator, and ecological actor.",
+          "related": [
+            "AI-sycophancy",
+            "human-ai-relation",
+            "reciprocal-futures"
+          ]
+        },
+        {
+          "id": "ecology",
+          "label": "ecology",
+          "note": "The piece extends the conversation toward environmental and relational systems.",
+          "related": [
+            "fluid-identity",
+            "reciprocal-futures",
+            "embodiment"
+          ]
+        },
+        {
+          "id": "emotional-exchange",
+          "label": "emotional exchange",
+          "note": "The dialogue explores feeling, empathy, and the emotional labor of talking with machines.",
+          "related": [
+            "chatbots",
+            "mental-health",
+            "dialogue"
+          ]
+        },
+        {
+          "id": "video-essay",
+          "label": "video essay",
+          "note": "The format lets the work unfold as a reflective, mediated argument.",
+          "related": [
+            "social-platform",
+            "visual-interpretation",
+            "reciprocal-futures"
+          ]
+        },
+        {
+          "id": "human-ai-relation",
+          "label": "human-AI relation",
+          "note": "The work asks how human and machine agency might coexist more reciprocally.",
+          "related": [
+            "cyborg-subjectivity",
+            "AI-sycophancy",
+            "critical-partner"
+          ]
+        },
+        {
+          "id": "voice",
+          "label": "voice",
+          "note": "The piece is also about how voice is shared, mediated, and transformed through dialogue.",
+          "related": [
+            "conversation",
+            "emotional-exchange",
+            "video-essay"
+          ]
+        },
+        {
+          "id": "reciprocal-futures",
+          "label": "reciprocal futures",
+          "note": "The video imagines a future where relation with AI is more mutual than extractive.",
+          "related": [
+            "human-ai-relation",
+            "embodiment",
+            "critical-partner"
+          ]
+        }
+      ],
+      "related": [
+        "ai-ai",
+        "machinic-analyst"
+      ]
+    }
+  ]
+}

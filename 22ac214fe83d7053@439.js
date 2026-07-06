@@ -237,13 +237,13 @@ function _id() {
 
 function _colorin() {
   return (
-    "#4dd2ff"
+    "rgb(199, 171, 85)"
   )
 }
 
 function _colorout() {
   return (
-    "#ff7a90"
+    "rgb(172, 140, 65)"
   )
 }
 
